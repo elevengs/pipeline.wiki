@@ -19,4 +19,67 @@ However, you can also edit them using apps that are installed by default, though
         1. [`nano`](https://www.nano-editor.org/)
         2. [`vi`](https://ex-vi.sourceforge.net/)
 
-## 
+## Format
+
+The `meta.json` file will look like this.
+
+```json
+{
+  "group": "MCPmTQParCKO",
+  "layers": [
+    {
+      "name": "phase",
+      "kind": "phase"
+    },
+    {
+      "name": "MCPmTQ",
+      "kind": "fluor"
+    }
+  ],
+  "image_dimensions": {
+    "x": {
+      "microns": 135.39,
+      "pixels": 2044
+    },
+    "y": {
+      "microns": 135.65,
+      "pixels": 2048
+    }
+  },
+  "date": "4/16/2026"
+}
+```
+
+### `group`
+Type: `string`
+
+The experimental group label; for example, this could be a certain strain name, or a genotype/phenotype. Each group will be analyzed separately by the pipeline.
+
+### `layers`
+Type: `list`
+
+The names and kinds of each layer. `kind` can be either `phase` (for a phase contrast layer) or `fluor` (for a fluorescence layer).
+
+The source images are assumed to be of shape `(N, X, Y)` where `N` is the length of this list. The order of the layers in this list should match the order in the source image.
+
+Each entry in the list may optionally provide `additional_focus_detection_config`, like so:
+```json
+{
+      "name": "MCPmTQ",
+      "kind": "fluor",
+      "additional_focus_detection_config": {
+            "bg_sub_radius": 2
+      }
+}
+```
+This will change the [focus detection parameters]() only as to that layer/channel for the files which this `meta.json` applies to.
+
+### `image_dimensions`
+Type: `dict`
+
+The size of each 2D layer. This is not required for ND2 files because the [ND2 metadata](https://github.com/tlambert03/nd2#metadata-structures) provides the same information.
+
+### `date`
+Type: `string`
+
+The date that this image was taken. This is used to check that each `group` has images from multiple different dates (biological replicates). The date can be formatted in whatever way you like.
