@@ -2,7 +2,8 @@ To get the position of a focus relative to its parent cell from absolute image c
 
 ## [Cell Outline](https://github.com/elevengs/pipeline/blob/master/src/quant/ezmaps/boundary.py) and [Poles](https://github.com/elevengs/pipeline/blob/master/src/quant/ezmaps/pole.py)
 
-The pipeline fits [basis splines](https://en.wikipedia.org/wiki/B-spline) to the contour of the cell mask. This outline is used to estimate the locations of the cell poles with a simple heuristic: the poles are the two points on the outline, opposite each other, that are separated by the greatest straight-line distance.
+1. The pipeline fits [basis splines](https://en.wikipedia.org/wiki/B-spline) to the contour of the cell mask.
+2. This outline is used to estimate the locations of the cell poles with a simple heuristic: the poles are the two points on the outline, opposite each other, that are separated by the greatest straight-line distance.
 
 ## [Midline](https://github.com/elevengs/pipeline/blob/master/src/quant/ezmaps/midline.py)
 
