@@ -5,6 +5,7 @@
 ## Reference
 1. [Focus Detection](https://github.com/elevengs/pipeline/wiki/Focus-Detection)
 2. [Cell Mapping](https://github.com/elevengs/pipeline/wiki/Cell-Mapping)
+3. [Representative Maps](https://github.com/elevengs/pipeline/wiki/Representative-Maps)
 
 ## Recommended Tools
 1. [Visual Studio Code](https://github.com/elevengs/pipeline/wiki/Visual-Studio-Code)
