@@ -91,7 +91,7 @@ It looks for one in each of the image file's parent folders. If there are multip
 
 ### Example
 
-For instance, a data folder might look something like this:
+For instance, a data folder (omitting the labels) might look something like this:
 ```
 data
 ├── meta.json
