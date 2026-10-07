@@ -1,5 +1,30 @@
 ## Steps
 
+1. Foci detection follows these steps, largely adapted from Claire's notebook.
+   1. The fluorescence channel's background intensity is removed by subtracting it from the original fluorescence channel.
+      1. The [rolling ball algorithm](https://scikit-image.org/docs/stable/api/skimage.restoration.html#skimage.restoration.rolling_ball) estimates background intensity.
+   2. Then, the fluorescence channel is denoised by adding the difference between it and the result of applying Gaussian blur (see [filters.unsharp_mask](https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.unsharp_mask)).
+   3. Next, Gaussian blur is applied to smooth any smaller scale blobs out of existence.
+      1. The original notebook used a standard deviation of 0.5 pixels for the blur kernel, meaning only features around 1 pixel in size would be blurred. This is functionally equivalent to no blur at all.
+         1. I found that a standard deviation of 1.2 pixels was far more accurate, meaning features around 2.4 pixels are removed.
+   4. The lower threshold for blob intensity can either be set manually or be calculated using a variant of the [1.5 IQR rule](https://online.stat.psu.edu/stat200/lesson/3/3.2).
+      1. The foreground pixels (any pixels inside a cell) are counted up and their intensities in the final blurred fluorescence image ranked.
+         1. The threshold is median + k × IQR, where k was determined by experimentation to be best set around 2.0.
+      2. This is my addition based on my observation that it produces very accurate results and requires no manual selection of a threshold.
+   5. Blob detection uses the [Laplacian of Gaussian](https://en.wikipedia.org/wiki/Blob_detection#The_Laplacian_of_Gaussian) algorithm as before in Claire's code.
+      1. Blobs are assigned to cells by [dilating the labels without overlap](https://scikit-image.org/docs/stable/api/skimage.segmentation.html#skimage.segmentation.expand_labels) (i.e. expanding the cells in every direction, but choosing the closer cell for pixels which would be covered by multiple cells) and checking which cell they land on.
+   6. The result of each step for the region around each cell can be visualized in a matplotlib plot which can be automatically generated.
+      1. See Sample Images.
+   7. The resulting information is saved in three CSV files:
+      1. `cells.csv`
+         1. Cell-indexed information, like the ID, group, FOV path, and dimensions, and more.
+      2. `cell_layers.csv`
+         1. Cell-indexed & fluorescence layer-indexed quantitative data.
+            1. Cell ID, layer name, group, FOV path, number of foci on this layer in this cell, etc.
+      3. `foci.csv`
+         1. Focus-indexed data.
+             1. Cell ID, layer ID, intensity values, coordinates, dimensions, etc. This is probably what you're interested in.
+
 ## Parameters
 
 These parameters determine what kinds of patterns in the fluorescence channels are detected as foci, as well as how the stepwise plots are generated. They are also documented in the help entry for `src.quant.main`.
