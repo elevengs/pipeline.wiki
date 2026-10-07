@@ -1,1 +1,1 @@
-This wiki will document in detail how to use the pipeline, explain how it works, and provide a basic walkthrough.
+This wiki documents, in varying levels of detail, how to use the pipeline and how it works.
