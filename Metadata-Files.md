@@ -6,7 +6,7 @@ JSON (JavaScript Object Notation) files are a common way to store information in
 
 ## Editing
 
-I recommend editing JSON files with Visual Studio Code (VS Code), which you should install anyway for running the pipeline (see [the installation instructions]()). 
+I recommend editing JSON files with Visual Studio Code (VS Code), which you should install anyway for running the pipeline (see [the installation instructions](https://github.com/elevengs/pipeline/wiki/Visual-Studio-Code#installation)). 
 
 However, you can also edit them using apps that are installed by default, though it will be less pleasant.
 1. MacOS: [TextEdit](https://support.apple.com/guide/textedit/welcome/mac)
