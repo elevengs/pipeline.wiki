@@ -1,5 +1,6 @@
 ## Guides
 1. [Basic Walkthrough](https://github.com/elevengs/pipeline/wiki/Basic-Walkthrough)
+    1. [Video Walkthrough](https://github.com/elevengs/pipeline/wiki/Video-Walkthrough)
 2. Command Line
     1. [Inventory](https://github.com/elevengs/pipeline/wiki/Inventory-%E2%80%90-Command-Line-Guide)
     2. [Finalize](https://github.com/elevengs/pipeline/wiki/Finalize-%E2%80%90-Command-Line-Guide)
