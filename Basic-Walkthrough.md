@@ -25,7 +25,7 @@ To run the pipeline, you will need:
 2. Obtain `pipeline` through one of the following methods
     1. **Clone (recommended)**
         1. [Make sure you have git](https://github.com/elevengs/pipeline/wiki/Git).
-        2. [In the terminal, change directories to where you want the pipeline to be](https://github.com/elevengs/pipeline/wiki/Terminal#changing-directories), and run `git clone https://github.com/elevengs/pipeline`
+        2. In the terminal, [change directories](https://github.com/elevengs/pipeline/wiki/Terminal#changing-directories) to where you want the pipeline to be, and run `git clone https://github.com/elevengs/pipeline`
         3. This will allow you to pull the latest changes by running the simple command `git pull` in the folder instead of re-downloading the code.
     2. Download (not recommended)
         1. Click [this link](https://github.com/elevengs/pipeline/archive/refs/heads/master.zip) and extract the ZIP archive.
