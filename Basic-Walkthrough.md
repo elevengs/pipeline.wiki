@@ -15,7 +15,7 @@ To run the pipeline, you will need:
         1. The labels should be in the same folder as the images they correspond to.
         2. The labels should be named by appending `_labels` to the file name. 
             1. For example, for an image named `Example.nd2`, there might be a `Example_labels.png` next to it.
-    4. Make, or download, a [`meta.json` file]() which tells the pipeline important information about the images you want to analyze.
+    4. Make, or download, a [`meta.json` file](https://github.com/elevengs/pipeline/wiki/Metadata-Files) which tells the pipeline important information about the images you want to analyze.
         1. For each image, the pipeline needs to be able to find a `meta.json` in either the same folder or a parent folder.
         2. You can download example `meta.json` files here:
             1. [For TIFF images](https://pastebin.com/dl/NiLKzRL8)
