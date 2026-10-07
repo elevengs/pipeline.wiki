@@ -82,4 +82,53 @@ The size of each 2D layer. This is not required for ND2 files because the [ND2 m
 ### `date`
 Type: `string`
 
-The date that this image was taken. This is used to check that each `group` has images from multiple different dates (biological replicates). The date can be formatted in whatever way you like.
+The date that this image was taken. This is used to check that each `group` has images from multiple different dates (biological replicates). The date can be formatted in whatever way you like. This is also not required for ND2 files for the same reason.
+
+## Layout
+
+The pipeline expects at least one `meta.json` file to be present for each image.
+It looks for one in each of the image file's parent folders. If there are multiple, the nearest to the image takes precedence; this way, you can have one `meta.json` for a really big folder, and override specific metadata for some images in that folder. 
+
+### Example
+
+For instance, a data folder might look something like this:
+```
+data
+├── meta.json
+├── StrainA
+│   ├── meta.json
+│   ├── Replicate1
+│   │   ├── 1.nd2
+│   │   ├── 2.nd2
+│   │   ├── 3.nd2
+│   │   └── meta.json
+│   ├── Replicate2
+│   │   ├── 1.nd2
+│   │   ├── 2.nd2
+│   │   └── 3.nd2
+│   └── Replicate3
+│       ├── 1.nd2
+│       ├── 2.nd2
+│       └── 3.nd2
+└── StrainB
+    ├── meta.json
+    ├── Replicate1
+    │   ├── 1.nd2
+    │   ├── 2.nd2
+    │   └── 3.nd2
+    ├── Replicate2
+    │   ├── 1.nd2
+    │   ├── 2.nd2
+    │   └── 3.nd2
+    └── Replicate3
+        ├── 1.nd2
+        ├── 2.nd2
+        └── 3.nd2
+```
+
+For the image at `data/StrainA/Replicate1/2.nd2`, there would be three `meta.json` files detected. In order of precedence:
+1. `data/StrainA/Replicate1/meta.json` - in the immediate parent folder
+2. `data/StrainA/meta.json` - in the grandparent folder
+3. `data/meta.json` - in the great-grandparent folder
+
+So, if the channels in `data/StrainA/Replicate1` got switched around for some reason, the `meta.json` in that folder could reflect that. Then, the images in that folder would be read with the swapped channel order, and all of the other images would be read with the normal channel order.
