@@ -21,3 +21,4 @@ To run the pipeline, you will need:
             1. [For TIFF images](https://pastebin.com/dl/NiLKzRL8)
             2. [For ND2 images](https://pastebin.com/dl/iGUdY89f)
         3. See the [`meta.json` documentation](https://github.com/elevengs/pipeline/wiki/Metadata-Files) for a more detailed explanation of this scheme.
+    5. By the end, your folder should be laid out something like [this](https://github.com/elevengs/pipeline/wiki/Example-Data-Folder-Layout).
