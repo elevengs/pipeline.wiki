@@ -1,11 +1,16 @@
 ## Guides
 1. [Basic Walkthrough](https://github.com/elevengs/pipeline/wiki/Basic-Walkthrough)
-2. [Metadata Files/`meta.json`](https://github.com/elevengs/pipeline/wiki/Metadata-Files)
+2. Command Line
+    1. [Inventory](https://github.com/elevengs/pipeline/wiki/Inventory-%E2%80%90-Command-Line-Guide)
+    2. [Finalize](https://github.com/elevengs/pipeline/wiki/Finalize-%E2%80%90-Command-Line-Guide)
+2. Setup
+    1. [Metadata Files/`meta.json`](https://github.com/elevengs/pipeline/wiki/Metadata-Files)
 
 ## Reference
-1. [Focus Detection](https://github.com/elevengs/pipeline/wiki/Focus-Detection)
-2. [Cell Mapping](https://github.com/elevengs/pipeline/wiki/Cell-Mapping)
-3. Plots
+1. [Segmentation](https://github.com/elevengs/pipeline/wiki/Segmentation)
+2. [Focus Detection](https://github.com/elevengs/pipeline/wiki/Focus-Detection)
+3. [Cell Mapping](https://github.com/elevengs/pipeline/wiki/Cell-Mapping)
+4. Plots
     1. [Length vs. Location Plots](https://github.com/elevengs/pipeline/wiki/Length-Location-Plots)
     2. [Representative Maps](https://github.com/elevengs/pipeline/wiki/Representative-Maps)
 
