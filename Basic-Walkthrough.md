@@ -46,4 +46,40 @@ To run the pipeline, you will need:
             2. `conda activate pipeline`
             3. `conda install -c conda-forge numpy scipy pandas matplotlib scikit-image tifffile imageio shapely seaborn tqdm pathspec h5py`
             4. `python -m pip install "nd2[legacy]" mpl-tools matplotlib-scalebar ruff ty`
-
+4. At this point, move your data folder to the same place as `pipeline` so that it is readily accessible.
+5. Run the pipeline in one of the following ways:
+    1. **Jupyter notebook (recommended)**:
+        1. Open `pipeline` in [Visual Studio Code](https://github.com/elevengs/pipeline/wiki/Visual-Studio-Code).
+            1. Make sure you have installed the extensions.
+        2. Click on the paper icon in the sidebar on the left of the screen to show the File Explorer. You should see `pipeline.ipynb`.
+        3. Open `pipeline.ipynb`.
+        4. At the top right of your window, it may ask you to select a kernel (the Python that it will use to run the notebook). 
+            1. Select whichever one ends with `-virtual-env` if there are multiple.
+        5. Read the information in the notebook. 
+        6. In the first cell, under the header "Configuration," change the line `DATA = Path("../../data")` to point to your data folder.
+            1. If the data folder and `pipeline` are siblings, i.e. right next to each other, write `DATA = Path("../data")`. 
+                1. This tells the notebook that your data folder is located one folder up from the folder the notebook is in (`..` means the immediate parent of the current folder).
+        7. Change the `INCLUDE` and `EXCLUDE` patterns to match only the images you want. Whatever images match an `INCLUDE` pattern and no `EXCLUDE` pattern will be analyzed.
+            1. These can be paths to the source files, like "A/B/C/D" 
+            2. You can include wildcards: 
+                1. "A/B/**/D" matches any descendent of "A/B" named "D" 
+                2. "A/B/*" matches any immediate descendent of "A/B" 
+                3. "A/B/**/*.tif" matches any descendent of "A/B" ending with ".tif" 
+            3. For further details see [the gitignore pattern matching documentation](https://git-scm.com/docs/gitignore).
+            4. These patterns **should not** match the labels images; those will be located automatically.
+        8. If you wish, adjust the [focus detection parameters](https://github.com/elevengs/pipeline/wiki/Focus-Detection#parameters) in the cell under the heading `Step 1: Inventory`.
+        9. Run the cells in the notebook in order.
+    2. Terminal
+        1. Open `pipeline` in [Visual Studio Code](https://github.com/elevengs/pipeline/wiki/Visual-Studio-Code).
+        2. [Open a terminal](https://github.com/elevengs/pipeline/wiki/Terminal#visual-studio-code-terminal) and ensure that you are in the `pipeline` folder.
+            1. If you are not, [change directories](https://github.com/elevengs/pipeline/wiki/Terminal#changing-directories) to it.
+        3. Activate your virtual environment if it is not already.
+            1. uv or conda: `source .venv/bin/activate`
+            2. Nix: `nix develop`
+        4. Inventory your fields of view, detecting foci and mapping cells:
+            1. `python -m src.quant.main ./out/cells ./out/cell_layers ./out/foci --root ../data --include "**/*.nd2" --max-workers 8`
+        5. Create plots and CSVs for each group:
+            1. `python -m src.finalize.main ./out/final --root ../../data --cells-dir ./out/cells --cell-layers-dir ./out/cell_layers --foci-dir ./out/foci --include "**/*.nd2" --max-workers 8`
+        6. You may have to add options or flags to each command.
+            1. Add the `--help` flag to either command for a list of options, arguments, and help.
+        7. See [the command line utility guide]() for a more thorough explanation of how to run through the terminal.
