@@ -7,6 +7,6 @@
 2. [Cell Mapping](https://github.com/elevengs/pipeline/wiki/Cell-Mapping)
 
 ## Recommended Tools
-1. [git](https://github.com/elevengs/pipeline/wiki/Git)
-2. [Visual Studio Code](https://github.com/elevengs/pipeline/wiki/Visual-Studio-Code)
+1. [Visual Studio Code](https://github.com/elevengs/pipeline/wiki/Visual-Studio-Code)
+2. [git](https://github.com/elevengs/pipeline/wiki/Git)
 3. [uv](https://github.com/elevengs/pipeline/wiki/uv)
