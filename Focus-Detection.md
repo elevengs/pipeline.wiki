@@ -14,7 +14,7 @@
    5. Blob detection uses the [Laplacian of Gaussian](https://en.wikipedia.org/wiki/Blob_detection#The_Laplacian_of_Gaussian) algorithm as before in Claire's code.
       1. Blobs are assigned to cells by [dilating the labels without overlap](https://scikit-image.org/docs/stable/api/skimage.segmentation.html#skimage.segmentation.expand_labels) (i.e. expanding the cells in every direction, but choosing the closer cell for pixels which would be covered by multiple cells) and checking which cell they land on.
    6. The result of each step for the region around each cell can be visualized in a matplotlib plot which can be automatically generated.
-      1. See Sample Images.
+      1. See [Sample Stepwise Plots](https://github.com/elevengs/pipeline/wiki/Sample-Stepwise-Plots).
    7. The resulting information is saved in three CSV files:
       1. `cells.csv`
          1. Cell-indexed information, like the ID, group, FOV path, and dimensions, and more.
