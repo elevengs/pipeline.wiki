@@ -72,7 +72,7 @@ Each entry in the list may optionally provide `additional_focus_detection_config
       }
 }
 ```
-This will change the [focus detection parameters]() only as to that layer/channel for the files which this `meta.json` applies to.
+This will change the [focus detection parameters](https://github.com/elevengs/pipeline/wiki/Focus-Detection#parameters) only as to that layer/channel for the files which this `meta.json` applies to.
 
 ### `image_dimensions`
 Type: `dict`
