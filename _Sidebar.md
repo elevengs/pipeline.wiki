@@ -3,6 +3,7 @@
 
 ## Reference
 1. [Focus Detection](https://github.com/elevengs/pipeline/wiki/Focus-Detection)
+2. [Metadata Files/`meta.json`](https://github.com/elevengs/pipeline/wiki/Metadata-Files)
 
 ## Recommended Tools
 1. [git](https://github.com/elevengs/pipeline/wiki/Git)
