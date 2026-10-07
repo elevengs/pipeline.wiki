@@ -1,5 +1,12 @@
 I recommend using the [Visual Studio Code](https://github.com/elevengs/pipeline/wiki/Visual-Studio-Code) terminal if you are not acquainted with the terminal.
 
+However, you can also use any terminal that is installed by default on your computer.
+1. MacOS: [Terminal](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac)
+2. Windows: [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701)
+3. Linux (if neither of these are installed, you probably know what you're doing anyway):
+    1. GNOME: [GNOME Terminal](https://wiki.gnome.org/Apps/Terminal)
+    2. KDE: [Konsole](https://apps.kde.org/konsole/)
+
 ## Visual Studio Code Terminal
 
 1. Open a folder in Visual Studio Code using the File > Open... menu item.
@@ -8,13 +15,6 @@ I recommend using the [Visual Studio Code](https://github.com/elevengs/pipeline/
 4. A new panel with a terminal should appear at the bottom of your window.
     1. You can open multiple terminals and switch between them by pressing the "+" button to the right of where it says "Terminal" in the new panel that opens.
 5. To run a command, click inside the blank region of the panel, type your command, and press enter.
-
-However, you can also use any terminal that is installed by default on your computer.
-1. MacOS: [Terminal](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac)
-2. Windows: [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701)
-3. Linux (if neither of these are installed, you probably know what you're doing anyway):
-    1. GNOME: [GNOME Terminal](https://wiki.gnome.org/Apps/Terminal)
-    2. KDE: [Konsole](https://apps.kde.org/konsole/)
 
 ## Changing directories
 
