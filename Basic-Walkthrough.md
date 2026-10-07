@@ -29,7 +29,7 @@ To run the pipeline, you will need:
         3. This will allow you to pull the latest changes by running the simple command `git pull` in the folder instead of re-downloading the code.
     2. Download (not recommended)
         1. Click [this link](https://github.com/elevengs/pipeline/archive/refs/heads/master.zip) and extract the ZIP archive.
-3. Install the Python dependencies.
+3. Install the Python dependencies using **one** of the following methods:
     1. **[uv (recommended)](https://docs.astral.sh/uv/)**:
         1. Make sure uv is installed.
         2. In the terminal, [change directories](https://github.com/elevengs/pipeline/wiki/Terminal#changing-directories) to the `pipeline` folder.
@@ -37,9 +37,9 @@ To run the pipeline, you will need:
             1. `uv venv .venv`
             2. `uv sync`
             3. `source .venv/bin/activate`
-    2. [Nix](https://nixos.org/)
+    2. [Nix](https://nixos.org/):
         1. `nix develop`
-    3. [conda](https://docs.conda.io/projects/conda/en/latest/index.html#)
+    3. [conda](https://docs.conda.io/projects/conda/en/latest/index.html#):
         1. In the terminal, [change directories](https://github.com/elevengs/pipeline/wiki/Terminal#changing-directories) to the `pipeline` folder.
         2. Run these commands in order:
             1. `conda create -n pipeline python=3.12`
