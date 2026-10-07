@@ -20,4 +20,4 @@ To run the pipeline, you will need:
         2. You can download example `meta.json` files here:
             1. [For TIFF images](https://pastebin.com/dl/NiLKzRL8)
             2. [For ND2 images](https://pastebin.com/dl/iGUdY89f)
-        3. See the [`meta.json` documentation]() for a more detailed explanation of this scheme.
+        3. See the [`meta.json` documentation](https://github.com/elevengs/pipeline/wiki/Metadata-Files) for a more detailed explanation of this scheme.
