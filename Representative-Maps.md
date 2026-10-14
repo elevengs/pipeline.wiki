@@ -20,7 +20,7 @@ In a given stratum, the median midline length is used as a reference; a scaling 
 The representative cell boundary is fitted as follows:
 1. Take a series of values $\theta$ (by default 500 from $-\pi$ to $\pi$).
 2. For each $\theta$, sample a point at angle $\theta$ with respect to each normalized constituent cell's centroid on its boundary. See [Cell Mapping](https://github.com/elevengs/pipeline/wiki/Cell-Mapping) for a further explanation of this coordinate.
-3. Take the arithmetic mean of those points.
+3. Take the arithmetic mean of those points over all cells.
 4. Fit a [basis spline](https://en.wikipedia.org/wiki/B-spline) to that series of points.
 
 Then, from its boundary, [the normal cell mapping process](https://github.com/elevengs/pipeline/wiki/Cell-Mapping) is followed to compute the pole locations, midline, and coordinate system.
