@@ -1,3 +1,5 @@
+## Steps
+
 In each group of fields of view, the identified cells are aggregated to form a set of "representative cells."
 
 1. Cells in the group are [stratified](https://github.com/elevengs/pipeline/wiki/Representative-Maps#Stratification) (usually into four strata) based on cell length.
@@ -29,6 +31,6 @@ The same linear transformation used to normalize each individual cell is applied
 
 Finally, the same points are mirrored across the vertical and horizontal lines bisecting the representative cell because the orientation of each individual cell is arbitrary.
 
-### Sample Image
+## Sample Image
 
 <img width="498" height="788" alt="image" src="https://github.com/user-attachments/assets/53e5b162-f034-476f-b67f-c39a02a36145" />
