@@ -1,11 +1,11 @@
 In each group of fields of view, the identified cells are aggregated to form a set of "representative cells."
 
-1. Cells in the group are stratified (usually into four strata) based on cell length.
-2. Each cell map is normalized.
-3. A representative cell is created for each stratum as an "average" of all of the cells.
-4. For each fluorescence channel, the foci from the underlying cells are plotted on the representative cell.
+1. Cells in the group are [stratified](https://github.com/elevengs/pipeline/wiki/Representative-Maps#Stratification) (usually into four strata) based on cell length.
+2. Each cell map is [normalized](https://github.com/elevengs/pipeline/wiki/Representative-Maps#Normalization).
+3. A representative cell is created for each stratum as an ["average"](https://github.com/elevengs/pipeline/wiki/Representative-Maps#Averaging) of all of its cells.
+4. For each fluorescence channel, the foci from the underlying cells are [plotted on the representative cell](https://github.com/elevengs/pipeline/wiki/Representative-Maps#Plotting-Foci).
 
-### Partitioning
+### Stratification
 
 The cells are sorted by their [midline](https://github.com/elevengs/pipeline/wiki/Cell-Mapping#midline) length. Then, they are stratified into a configurable number of strata; the default is four. Each stratum is processed separately.
 
