@@ -27,9 +27,10 @@ I will be using the UV format for the rest of this guide.
 
 The command line version accepts one ["argument"](https://betterdev.blog/command-line-arguments-anatomy-explained/) which you must provide for the command to run: the `out` directory to write the groupwise plots and CSVs to.
 
-The command invocation will, before adding any [options](), look something like 
+I prefer to set this to `./out/final`.
+Thus, the command invocation will, before adding any [options](https://github.com/elevengs/pipeline/wiki/Finalize-%E2%80%90-Command-Line-Guide#options), look something like 
 ```
-uv run src.finalize.main ./out/finalize [...options]
+uv run src.finalize.main ./out/final [...options]
 ```
 
 ### Options
@@ -37,7 +38,7 @@ uv run src.finalize.main ./out/finalize [...options]
 In addition to arguments, there are many [options](https://en.wikipedia.org/wiki/Command-line_interface) which you may, but do not have to, provide. (In reality, the command will not do anything useful if you don't provide the options.) These options are all documented in the help text, which you can view with
 
 ```
-uv run src.quant.main --help
+uv run src.finalize.main --help
 ```
 
 #### `root`
@@ -45,7 +46,7 @@ uv run src.quant.main --help
 This option tells the `batch_inventory` function what folder to look to to find your image files. This should usually be set to your data folder:
 
 ```
-uv run src.quant.main ./out/cells ./out/cell_layers ./out/foci --root ../data
+uv run src.finalize.main ./out/cells ./out/cell_layers ./out/foci --root ../data
 ```
 
-No images outside the root will be processed. This also determines where, precisely, the CSVs are saved; the structure of each of the output directories will mirror the `root` directory. 
+No images outside the root will be processed. This also determines where, precisely, the CSVs are expected to be found; the structure of each of the output directories will mirror the `root` directory. 
