@@ -90,7 +90,7 @@ uv run src.quant.main ./out/cells ./out/cell_layers ./out/foci --root ../data --
 
 #### `exclude`
 
-Works like the opposite of `include`.
+Works like the opposite of [`include`](https://github.com/elevengs/pipeline/wiki/Inventory-%E2%80%90-Command-Line-Guide#include).
 
 Include all TIFFs except the labels (they will be automatically included anyway):
 ```
