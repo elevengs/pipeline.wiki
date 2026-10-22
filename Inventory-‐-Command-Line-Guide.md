@@ -1,4 +1,4 @@
-The `batch_inventory` function, exposed to the command line in [src/quant/main.py](https://github.com/elevengs/pipeline/blob/master/src/quant/main.py), takes in a group of images and their labels and returns:
+The `batch_inventory` function, exposed to the command line in [src/quant/main.py](https://github.com/elevengs/pipeline/blob/master/src/quant/main.py), takes in a set of images and their labels and returns:
 
 1. A list of cells
 2. A list of cell layers (cell + fluorescence channel combination)
