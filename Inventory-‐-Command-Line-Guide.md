@@ -88,4 +88,12 @@ You can add the option multiple times, for instance to include all TIFFs and ND2
 uv run src.quant.main ./out/cells ./out/cell_layers ./out/foci --root ../data --include "**/*.nd2" --include "**/*.tif"
 ```
 
+#### `exclude`
+
+Works like the opposite of `include`.
+
+Include all TIFFs except the labels (they will be automatically included anyway):
+```
+uv run src.quant.main ./out/cells ./out/cell_layers ./out/foci --root ../data --include "**/*.tif" --exclude "**/*_labels.tif"
+```
 
