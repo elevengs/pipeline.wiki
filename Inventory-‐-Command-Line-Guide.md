@@ -54,3 +54,38 @@ uv run src.quant.main ./out/cells ./out/cell_layers ./out/foci --root ../data
 ```
 
 No images outside the root will be processed. This also determines where, precisely, the CSVs are saved; the structure of each of the output directories will mirror the `root` directory.
+
+#### `include`
+
+Includes particular images in the batch inventory by a glob pattern evaluated with respect to the `root` folder. By default, this will be set to include all ND2 files in all subdirectories of the `root` folder.
+
+A glob pattern is essentially a template that will "match" certain files. A glob pattern can be as simple as a file name or path, or it can include wildcards. 
+
+`*` matches any sequence of characters without slashes, and `**/*` matches any sequence of characters at all.
+
+| Pattern | Matches | Does not match |
+|---|---|---|
+| **`*`**`.nd2` | **`foo`**`.nd2`<br>**`bar`**`.nd2`<br>**`baz`**`.nd2` | `foo/bar.nd2`<br>`baz.tif` |
+| **`*`**`.tif` | **`foo`**`.tif`<br>**`bar`**`.tif`<br>**`baz`**`.tif` | `foo/bar.tif`<br>`baz.nd2` |
+| **`**`**`/`**`*`**`.nd2` | **`foo`**`.nd2`<br>**`bar`**`/`**`baz`**`.nd2`<br>**`foo/bar`**`/`**`baz`**`.nd2` | `foo.tif`<br>`bar/baz.tif` |
+| **`**`**`/`**`*`**`.tif` | **`foo`**`.tif`<br>**`bar`**`/`**`baz`**`.tif`<br>**`foo/bar`**`/`**`baz`**`.tif` | `foo.nd2`<br>`bar/baz.nd2` |
+| `foo/`**`*`**`.nd2` | `foo/`**`bar`**`.nd2` | `baz/bar.nd2` |
+| `foo/bar.nd2` | `foo/bar.nd2` | `foo/bar.tif`<br>`foo.tif`<br>`bar.tif` |
+
+See [the gitignore pattern matching documentation](https://git-scm.com/docs/gitignore) for more detailed information.
+
+Include all TIFFs:
+```
+uv run src.quant.main ./out/cells ./out/cell_layers ./out/foci --root ../data --include "**/*.tif"
+```
+Include all ND2s:
+```
+uv run src.quant.main ./out/cells ./out/cell_layers ./out/foci --root ../data --include "**/*.nd2"
+```
+
+You can add the option multiple times, for instance to include all TIFFs and ND2s:
+```
+uv run src.quant.main ./out/cells ./out/cell_layers ./out/foci --root ../data --include "**/*.nd2" --include "**/*.tif"
+```
+
+
