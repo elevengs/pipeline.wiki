@@ -41,12 +41,6 @@ In addition to arguments, there are many [options](https://en.wikipedia.org/wiki
 uv run src.finalize.main --help
 ```
 
-#### `root`
+#### `root`, `include`, `exclude`
 
-This option tells the `batch_inventory` function what folder to look to to find your image files. This should usually be set to your data folder:
-
-```
-uv run src.finalize.main ./out/cells ./out/cell_layers ./out/foci --root ../data
-```
-
-No images outside the root will be processed. This also determines where, precisely, the CSVs are expected to be found; the structure of each of the output directories will mirror the `root` directory. 
+See [the `inventory` command line guide](https://github.com/elevengs/pipeline/wiki/Inventory-%E2%80%90-Command-Line-Guide) for an explanation of these options.
