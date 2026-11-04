@@ -14,6 +14,7 @@
 4. Plots
     1. [Length vs. Location Plots](https://github.com/elevengs/pipeline/wiki/Length-Location-Plots)
     2. [Representative Maps](https://github.com/elevengs/pipeline/wiki/Representative-Maps)
+        1. [Sample Images](https://github.com/elevengs/pipeline/wiki/Representative-Map-Sample-Images)
 
 ## Recommended Tools
 1. [Visual Studio Code](https://github.com/elevengs/pipeline/wiki/Visual-Studio-Code)
