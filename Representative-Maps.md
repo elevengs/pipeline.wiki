@@ -1,3 +1,7 @@
+## Goal
+
+Representative maps aim to show the average shapes of cells of various lengths and how fluorescent foci are distributed on those cells. This is similar to the [Spideymaps](https://github.com/d-foust/spideymaps) representative cell plots (see [Sample Images](https://github.com/elevengs/pipeline/wiki/Representative-Map-Sample-Images)).
+
 ## Steps
 
 In each group of fields of view, the identified cells are aggregated to form a set of "representative cells."
