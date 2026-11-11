@@ -34,7 +34,15 @@ Flag: `--detection-threshold-method`
 Default: `IQR_multiple`  
 Type: `string`
 
-What method to use to determine the intensity threshold for focus detection. `absolute` will use the value provided for `--absolute-detection-threshold`, and `IQR_multiple` will use the median plus a multiple of the interquartile range of the pixel intensities inside cell boundaries.
+What method to use to determine the intensity threshold for focus detection. `absolute` will use the value provided for `--absolute-detection-threshold`, `IQR_multiple` will use the median plus a multiple of the interquartile range of the pixel intensities inside cell boundaries, and `yen` will use [Yen's thresholding algorithm](https://scikit-image.org/docs/dev/api2/skimage2.filters.threshold_yen.html).
+
+### `detection_threshold_scope`  
+Flag: `--detection-threshold-scope`  
+Default: `fov`  
+Type: `string`
+
+What scope a detection threshold should have. `fov` will calculate the detection threshold as to a particular field of view, and `cell` will calculate it as to a particular cell.
+
 
 ### `absolute_detection_threshold`  
 Flag: `--absolute-detection-threshold`  
