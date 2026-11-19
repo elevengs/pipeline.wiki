@@ -11,7 +11,7 @@
 1. [Segmentation](https://github.com/elevengs/pipeline/wiki/Segmentation)
 2. [Focus Detection](https://github.com/elevengs/pipeline/wiki/Focus-Detection)
 3. [Cell Mapping](https://github.com/elevengs/pipeline/wiki/Cell-Mapping)
-4. Plots
+4. [Plots](https://github.com/elevengs/pipeline/wiki/Plot-Config)
     1. [Length vs. Location Plots](https://github.com/elevengs/pipeline/wiki/Length-Location-Plots)
     2. [Representative Maps](https://github.com/elevengs/pipeline/wiki/Representative-Maps)
         1. [Sample Images](https://github.com/elevengs/pipeline/wiki/Representative-Map-Sample-Images)
