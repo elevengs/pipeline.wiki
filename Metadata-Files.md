@@ -62,17 +62,25 @@ The names and kinds of each layer. `kind` can be either `phase` (for a phase con
 
 The source images are assumed to be of shape `(N, X, Y)` where `N` is the length of this list. The order of the layers in this list should match the order in the source image.
 
-Each entry in the list may optionally provide `additional_focus_detection_config`, like so:
+Each entry in the list may optionally provide `additional_focus_detection_config` and/or `additional_plot_config`, like so:
 ```json
 {
       "name": "MCPmTQ",
       "kind": "fluor",
       "additional_focus_detection_config": {
             "bg_sub_radius": 2
+      },
+      "additional_plot_config": {
+            "rep_foci_symmetrize": "x",
+            "rep_foci_average_method": "tukey_biweight_location",
+
+            "rep_intensity_scalebar_size_um": 3
       }
 }
 ```
-This will change the [focus detection parameters](https://github.com/elevengs/pipeline/wiki/Focus-Detection#parameters) only as to that layer/channel for the files which this `meta.json` applies to.
+This will change the [focus detection parameters](https://github.com/elevengs/pipeline/wiki/Focus-Detection#parameters) or [plot config](https://github.com/elevengs/pipeline/wiki/Plot-Config) only as to that layer/channel for the files which this `meta.json` applies to.
+
+Note that all FOVs within a group must have the same plot config for each layer.
 
 ### `image_dimensions`
 Type: `dict`
